@@ -1,0 +1,2 @@
+# Introduction
+This javascript library allows you to include your own Picasa Webalbum(s) into your own site. Your visitors will never know the photo's came from google. (unless they see the loading/traffic to and from google :-)
